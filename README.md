@@ -8,9 +8,9 @@ If these tools or dats help save you time or assist in your own preservation eff
 # Eggman’s Arcade Repository 
 
 ### Current Archive Size (ZStandard)
-Arcade Repo: 20.6 TB  
-Arcade Repo Comp: 3.74 TB  
-Arcade Repo Supp: 920.7 GB  
+Arcade Repo: 21.8 TB  
+Arcade Repo Comp: 3.7 TB  
+Arcade Repo Supp: 955 GB  
 
 --- 
 
